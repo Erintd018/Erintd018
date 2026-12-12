@@ -1,7 +1,5 @@
 # Hi, I'm Erin 👋
 
-**I've spent years building ecosystems for developers. Now, with AI, I'm becoming one myself.**
-
 **AI Ecosystems · Search · Developer Relations · AI Builder**
 
 I've spent my career connecting AI technology with the people who build, adopt, and grow it — from search commercialization to deep learning frameworks, large language models, and now search infrastructure for AI agents.
@@ -20,13 +18,12 @@ I started with zero coding experience.
 
 What fascinates me about this era of AI is how much the distance between *having an idea* and *making it real* has shrunk.
 
-With coding agents, I've been experimenting with things I never imagined I could build myself.
+I've been experimenting with things I never imagined I could build myself.
 
 - 🧩 Creating [reusable AI skills](https://github.com/Erintd018/ai-product-ops-research) for research and everyday workflows.
-- 📚 Building a personalized learning app for my child.
+- 📚 Building personalized learning apps for my child.
 - 🔍 Developing a market intelligence agent powered by Querit Search API.
 - 🧪 Evaluating LLMs and agent tools to understand their real-world capabilities and limitations.
-- 📰 Automating [daily intelligence briefings](https://github.com/Erintd018/ai-overseas-daily) on the global AI industry.
 
 I'm still learning, still experimenting, and constantly surprising myself.
 
