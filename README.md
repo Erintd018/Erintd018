@@ -1,6 +1,6 @@
 # Hi, I'm Erin 👋
 
-**I've spent years building ecosystems for developers. Now, with AI, I'm becoming one myself.**
+**I've spent years building ecosystems for AI developers. Now, with AI, I'm becoming one myself.**
 
 ### 🌱 My journey
 
