@@ -10,7 +10,7 @@ Along the way, I've worked with developers, enterprises, government agencies, an
 
 - **Deep learning frameworks** — Building developer and industry ecosystems around an open-source deep learning framework.
 - **Large language models** — Growing the ecosystem around large language models, connecting developers, enterprises, and partners.
-- **[Querit](https://querit.ai)** — Building the developer ecosystem for Search APIs, exploring how AI agents discover, retrieve, and use information.
+- **[Querit](https://querit.ai)** — Building the ecosystem for Search APIs, exploring how AI agents discover, retrieve, and use information.
 
 ### 🛠️ Building without a coding background
 
